@@ -2,4 +2,8 @@ hello
 something
 editied from the site
 added a random feature
+<<<<<<< HEAD
 commit from main
+=======
+commit from clash
+>>>>>>> clash-branch
